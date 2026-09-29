@@ -1,11 +1,83 @@
+# ── Secretos y entorno (nunca se suben) ──────────────────────────
 .env
 .env.*
 !.env.example
 *.pem
 *.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+secrets/
+secretos/
+credenciales*
+service-account*.json
+.supabase/
+supabase/.temp/
+supabase/.branches/
+
+# ── Datos reales o volcados ──────────────────────────────────────
+*.dump
+*.sql.gz
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+volcados/
+respaldos/
+
+# ── Herramientas de IA y agentes (locales de cada persona) ───────
+.claude/
+.agents/
+.cursor/
+.aider*
+.continue/
+.windsurf/
+.copilot/
+CLAUDE.md
+AGENTS.md
+skills-lock.json
+
+# ── Dependencias y compilación ───────────────────────────────────
 node_modules/
+.pnp
+.pnp.js
 dist/
 build/
-.vscode/
+out/
+.astro/
+.next/
+.cache/
+.turbo/
+coverage/
+*.tsbuildinfo
+target/
+
+# ── Registros ────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── Editores y sistema operativo ─────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
 .idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
 .DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Temporales ───────────────────────────────────────────────────
+tmp/
+temp/
+*.tmp

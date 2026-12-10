@@ -13,7 +13,7 @@ Lector nativo con modo offline. Consume `/api/legal.json` de `kenso-web` y la AP
 
 ## Ecosistema
 
-[kenso-web](https://codeberg.org/Kenso/kenso-web) · [kenso-data](https://codeberg.org/Kenso/kenso-data) · [kenso-api](https://codeberg.org/Kenso/kenso-api) · [kenso-reader](https://codeberg.org/Kenso/kenso-reader)
+[kenso-web](https://codeberg.org/oach-dev/kenso-web) · [kenso-data](https://codeberg.org/oach-dev/kenso-data) · [kenso-api](https://codeberg.org/oach-dev/kenso-api) · [kenso-reader](https://codeberg.org/oach-dev/kenso-reader)
 
 > Estado: repositorio recién creado, sin código todavía.
 

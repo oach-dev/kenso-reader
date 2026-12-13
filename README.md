@@ -1,21 +1,18 @@
 # Kenso Reader
 
-Cliente de escritorio de Kenso (Linux, Windows, macOS).
+Lector de manga de [Kenso](https://kenso.oach.dev) para Linux (soporte completo en Arch) y, después, Android.
 
-## Responsabilidad
+> Estado: repositorio recién creado, sin código todavía.
 
-Lector nativo con modo offline. Consume `/api/legal.json` de `kenso-web` y la API de `kenso-api`.
+## Qué hará
+
+Abrir tus propios archivos, funcionar sin conexión y sincronizar tu avance con tu cuenta de Kenso.
+No aloja ni distribuye mangas.
 
 ## Reglas del repo
 
 - Nunca se sube `.env`, claves `service_role`, secretos de Stripe ni datos reales de usuarios.
-- Identificadores y código en español, igual que `kenso-web`.
-
-## Ecosistema
-
-[kenso-web](https://codeberg.org/oach-dev/kenso-web) · [kenso-data](https://codeberg.org/oach-dev/kenso-data) · [kenso-api](https://codeberg.org/oach-dev/kenso-api) · [kenso-reader](https://codeberg.org/oach-dev/kenso-reader)
-
-> Estado: repositorio recién creado, sin código todavía.
+- Identificadores y código en español.
 
 ## Licencia
 

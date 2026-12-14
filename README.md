@@ -1,21 +1,26 @@
 # Kenso Reader
 
-Lector de manga de [Kenso](https://kenso.oach.dev) para Linux (soporte completo en Arch) y, después, Android.
+Lector de manga de [Kenso](https://kenso.oach.dev). Primero para Linux, después para Android.
 
-> Estado: repositorio recién creado, sin código todavía.
+> **Estado: en preparación.** Todavía no hay código ni nada que instalar.
 
-## Qué hará
+## Qué se planea
 
-Abrir tus propios archivos, funcionar sin conexión y sincronizar tu avance con tu cuenta de Kenso.
-No aloja ni distribuye mangas.
+- Abrir tus propios archivos.
+- Funcionar sin conexión.
+- Sincronizar tu avance de lectura con tu cuenta de Kenso.
+- En Linux, soporte completo en Arch Linux.
 
-## Reglas del repo
+Son planes: ninguna de estas funciones existe aún y pueden cambiar.
 
-- Nunca se sube `.env`, claves `service_role`, secretos de Stripe ni datos reales de usuarios.
-- Identificadores y código en español.
+Kenso Reader no aloja ni distribuye mangas.
 
 ## Licencia
 
-[PolyForm Strict 1.0.0](LICENSE), © 2026 Osvaldo A. Cárdenas. Es código visible, **no** código abierto: puedes
-revisarlo y usarlo con fines no comerciales, pero no modificarlo ni distribuirlo. El texto de `LICENSE` es el que
-vale. No se aceptan contribuciones de código sin acuerdo previo por escrito.
+[PolyForm Strict 1.0.0](LICENSE). © 2026 Osvaldo A. Cárdenas.
+
+El código de este repositorio es visible, pero **no es código abierto**. La licencia permite usarlo con fines no
+comerciales, pero no distribuirlo, modificarlo ni crear obras basadas en él. Este resumen es orientativo; el texto
+de [LICENSE](LICENSE) es el que vale.
+
+No se aceptan contribuciones de código sin acuerdo previo por escrito.
